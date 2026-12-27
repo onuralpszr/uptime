@@ -23,8 +23,6 @@ sites:
     url: https://koji.fedoraproject.org/koji/
   - name: Github Stats
     url: https://ghstats.onuralpsezer.com/
-  - name: GDGSamsun Website
-    url: https://gdgsamsun.org
 
 status-website:
   # Add your custom domain name, or remove the `cname` line if you don't have a domain
@@ -40,8 +38,7 @@ status-website:
       href: /
     - title: GitHub
       href: https://github.com/$OWNER/$REPO
-  status-website:
-    theme: dark
+  theme: dark
 
 # Upptime also supports notifications, assigning issues, and more
 # See https://upptime.js.org/docs/configuration
