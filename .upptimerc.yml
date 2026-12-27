@@ -96,7 +96,7 @@ status-website:
     article.down-active.degraded { background: var(--degraded-background-color); border-color: var(--degraded-border-left-color) !important; }
 
     /* site cards */
-    .live-status { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 1rem; }
+    .live-status { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 400px), 1fr)); gap: 1rem; }
     .live-status article { margin: 0; }
     article.graph {
       --s: var(--up-border-left-color);
@@ -116,7 +116,7 @@ status-website:
     article.graph.degraded h4::after { content: "Degraded"; }
     article.graph.down h4::after { content: "Down"; }
     article.graph > div { font-size: 0.875rem; color: var(--muted); }
-    article.graph .data { display: block; padding: 0; font-size: 1.6rem; font-weight: 600; line-height: 1.25; color: var(--body-text-color); font-variant-numeric: tabular-nums; }
+    article.graph .data { display: block; padding: 0 !important; font-size: 1.6rem; font-weight: 600; line-height: 1.25; color: var(--body-text-color); font-variant-numeric: tabular-nums; }
     /* response time graph along the bottom */
     article.graph::before {
       content: "";
